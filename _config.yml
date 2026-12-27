@@ -3,4 +3,4 @@ logo: /assets/img/portfolio.png
 description: Investigating motor-cognitive networks with engineering tools
 theme: jekyll-theme-minimal
 favicon: /assets/img/spiral.png
-exclude: [Gemfile, Gemfile.lock, LICENSE, README.md, docs, script, vendor]
+exclude: [Gemfile, Gemfile.lock, LICENSE, README.md, vendor]
