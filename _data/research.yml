@@ -1,0 +1,101 @@
+# One item per topic, in page order. Entry fields:
+#   title, authors, venue, year, links (label + url), and optional note and image.
+#   Link labels are only: Paper, Poster, Presentation.
+#   image is a file name in assets/img/research/; leave it out for a text-only entry.
+#   The first "Wang, Y." in authors is shown in bold.
+
+- topic: Neurorehabilitation
+  entries:
+    - title: "Somato-cognitive action network in focal dystonia"
+      authors: "Wang, Y., Huynh, B., Ren, J., Chen, M., Zhang, W., Hu, D., Li, S., Liu, H., Kimberley, T.J."
+      venue: "Movement Disorders"
+      year: 2025
+      image: scan-in-dystonia.png
+      links:
+        - label: Paper
+          url: "https://movementdisorders.onlinelibrary.wiley.com/doi/10.1002/mds.70021"
+
+    - title: "Motor recovery following rTMS for post-stroke aphasia: A case study with tractography"
+      authors: "Wang, Y., Kelkar, A., Harvey, D.Y., Medaglia, J.D., Hamilton, R., Coslett, H.B."
+      venue: "25th Annual Meeting of the Organization for Human Brain Mapping (OHBM)"
+      year: 2023
+      note: "Montréal, Canada."
+      image: case-study-tractography.png
+      links:
+        - label: Poster
+          url: "https://www.humanbrainmapping.org/i4a/pages/index.cfm?pageid=4114"
+
+- topic: Engineering
+  entries:
+    - title: "Coils are not created equal: Effects on TMS thresholding"
+      authors: "Wang, Y., Wang, Y., Vora, I., Huynh, B.P., Picard-Fraser, M., Daneshzand, M., Nummenmaa, A., Kimberley, T.J."
+      venue: "Brain Stimulation"
+      year: 2024
+      image: coil-comparison.png
+      links:
+        - label: Paper
+          url: "https://linkinghub.elsevier.com/retrieve/pii/S1935861X23019605"
+
+    - title: "Effect of head positioning on TMS intensity: E-field modeling and validation"
+      authors: "Wang, Y., Wartman, W., Vora, I., Miles, A., Huynh, B., Makaroff, S.N., Kimberley, T.J."
+      venue: "5th International Brain Stimulation Conference"
+      year: 2023
+      note: "Lisbon, Portugal."
+      image: head-positioning.png
+      links:
+        - label: Presentation
+          url: "https://www.brainstimjrnl.com/article/S1935-861X(23)00073-6/fulltext"
+
+- topic: Perception
+  entries:
+    - title: "Aesthetic appraisals of literary style and emotional intensity in narrative engagement are neurally dissociable"
+      authors: "Hartung, F.*, Wang, Y.*, Mak, M., Willems, R., Chatterjee, A. (*co-first author)"
+      venue: "Communications Biology"
+      year: 2021
+      note: "Data Blitz Video at CNS2020."
+      image: aesthetic-literature.png
+      links:
+        - label: Paper
+          url: "https://www.nature.com/articles/s42003-021-02926-0"
+        - label: Presentation
+          url: "https://youtu.be/cDaP8c-LHDc"
+
+    - title: "Can they touch? A Novel Mental Motor Imagery Task Indexes Back Pain"
+      authors: "Coslett, H.B., Medina, J., Goodman, D.K., Wang, Y., Burkey, A."
+      venue: "Frontiers in Pain Research"
+      year: 2023
+      image: can-touch.png
+      links:
+        - label: Paper
+          url: "https://www.frontiersin.org/articles/10.3389/fpain.2023.1189695/full"
+
+    - title: "How conspicuous are peacock eyespots and other colorful feathers in the eyes of mammalian predators?"
+      authors: "Kane, S. A., Wang, Y., Fang, R., Lu, Y., & Dakin, R."
+      venue: "PLOS ONE"
+      year: 2019
+      image: peacock-feather.png
+      links:
+        - label: Paper
+          url: "https://doi.org/10.1371/journal.pone.0210924"
+
+- topic: Peace
+  entries:
+    - title: "Self-Formation: A Philosophical Perspective on the Reconciliation Process at Peace Museums in Japan and China"
+      authors: "Wang, Y."
+      venue: "Asia-Pacific Peace Research Association Conference"
+      year: 2017
+      note: "Penang, Malaysia."
+      links:
+        - label: Paper
+          url: "https://drive.google.com/file/d/1jpVP-thCx1i9Cz97EsreCO6G1F9VQl9O/view?usp=share_link"
+        - label: Presentation
+          url: "https://appra.net/appra-conference-2017/"
+
+    - title: "The Diaries of John Rabe witness the Nanjing Massacre"
+      authors: "Yang, S., Wang, Y."
+      venue: "9th International Conference of Museums for Peace"
+      year: 2017
+      note: "Belfast, Northern Ireland."
+      links:
+        - label: Presentation
+          url: "https://inmp2017.museumsforpeace.org/parallel-session-2"

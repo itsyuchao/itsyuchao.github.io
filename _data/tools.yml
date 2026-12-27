@@ -1,0 +1,14 @@
+# Entries for the Tools page. Same fields as _data/research.yml; images also go in assets/img/research/.
+
+- title: "EEG Recorder"
+  note: "Android app that keeps a copy of each ANT Neuro eego™ recording on the phone, in case Wi-Fi drops."
+  links:
+    - label: Download
+      url: "https://github.com/itsyuchao/eeg-recorder/releases"
+
+- title: "Hemodynamic Balloon Model"
+  note: "Interactive stimulus-to-BOLD simulator of Buxton et al. (2004), NeuroImage."
+  image: balloon-model.png
+  links:
+    - label: Open simulator
+      url: "./tools/balloon-model/"

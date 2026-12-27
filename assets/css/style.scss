@@ -3,10 +3,58 @@
 
 @import "{{ site.theme }}";
 
+$blue: #2158C7;
+a { color: $blue; }  // includes the site title
+a:hover, a:focus { color: #143A80; }
+
 .site-title::before {
 	content: url("/assets/img/spiral.png");
 	display: inline-block;
 	position: relative;
 	width: 37px;
 	top: 5px;
+}
+
+/* All pages: ### topic = bold with a rule, paragraph = 15px text, list = 13px gray details */
+section {
+	h3 { margin: 32px 0 16px; padding-bottom: 8px; border-bottom: 1px solid #e5e5e5; font-size: 18px; }
+	h4, > p { margin: 0 0 16px; color: #222; font-size: 15px; font-weight: normal; line-height: 1.4; }
+	ul { margin: 0 0 16px; padding-left: 20px; font-size: 13px; }
+	li { margin-bottom: 2px; list-style: disc; }
+	li ul { margin: 4px 0 8px; }
+	li p { margin: 0; }
+	> p + ul { margin-top: -12px; }  // keep a list close to its paragraph
+}
+
+/* Research and Tools entries (_data/research.yml, _data/tools.yml, _includes/entries.html) */
+.research {
+	h4 { margin-bottom: 4px; }
+	p { margin: 0 0 2px; font-size: 13px; }
+	strong { font-weight: normal; }  // my name: darker, not bold
+	.entry { display: flex; gap: 40px; margin-bottom: 24px; }
+	.entry-text { flex: 0 1 360px; min-width: 0; }  // text 360 : figure 240 = 3:2
+	.figure, .enlarged { padding: 0; border: 0; background: #fff; cursor: zoom-in; }
+	.figure { flex: none; width: 240px; height: 160px; }  // 3:2 box
+	.figure img { display: block; width: 100%; height: 100%; object-fit: contain; }  // scale to fit, never stretch or crop
+	.enlarged { padding: 20px; cursor: zoom-out; }  // browser popover: click or Esc closes it
+	.enlarged img { display: block; max-width: calc(100vw - 80px); max-height: calc(100vh - 80px); }
+	.enlarged::backdrop { background: rgba(0, 0, 0, 0.6); }
+	.button {
+		display: inline-block;
+		margin: 4px 6px 0 0;
+		padding: 0 8px;
+		border: 1px solid $blue;
+		border-radius: 4px;
+		font-size: 12px;
+		font-weight: normal;
+	}
+	.button:hover, .button:focus { background: #f0f6fa; }
+}
+@media screen and (max-width: 720px) {
+	.research .entry { flex-direction: column-reverse; gap: 10px; }
+	.research .entry-text { flex: none; }
+	.research .figure { width: 100%; max-width: 400px; height: auto; }
+	.research .figure img { height: auto; aspect-ratio: 3 / 2; }
+	.research .enlarged { padding: 0; max-width: none; }
+	.research .enlarged img { max-width: 100vw; max-height: 100vh; }
 }

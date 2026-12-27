@@ -1,0 +1,13 @@
+{% for item in include.entries %}
+<div class="entry">
+  <div class="entry-text">
+    <h4>{{ item.title }}</h4>
+    {% if item.authors %}<p>{{ item.authors | replace_first: "Wang, Y.", "<strong>Wang, Y.</strong>" | replace: "</strong>*", "*</strong>" }}</p>{% endif %}
+    <p>{% if item.venue %}<em>{{ item.venue }}</em>, {{ item.year }}{% if item.note %}. {% endif %}{% endif %}{{ item.note }}</p>
+    <p>{% for link in item.links %}<a class="button" href="{{ link.url }}">{{ link.label }}</a>{% endfor %}</p>
+  </div>
+  {% if item.image %}{% assign id = item.image | slugify | prepend: "fig-" %}{% capture img %}<img class="noHover" src="{{ item.image | prepend: '/assets/img/research/' | relative_url }}" alt="Figure: {{ item.title | strip_html | escape }}">{% endcapture %}
+  <button class="figure" popovertarget="{{ id }}" title="Enlarge">{{ img }}</button>
+  <button class="enlarged" popovertarget="{{ id }}" id="{{ id }}" title="Close" popover>{{ img }}</button>{% endif %}
+</div>
+{% endfor %}
