@@ -38,3 +38,7 @@ bundle exec jekyll serve --livereload
 ```
 
 Then open <http://localhost:4000>.
+
+## License
+
+Content is all rights reserved, code is MIT, published figures are under their publishers' terms, and the original Minimal theme is CC0. See [LICENSE](LICENSE).
