@@ -80,4 +80,4 @@ Capriccio Diabolico: [Kazuhito Yamashita](https://youtu.be/PQX4EKXks5g)
 
 [Face Perception of Different Species: A Graded N170 Response?](https://drive.google.com/file/d/1UI4O6iI0z1iVAUPjtsSlQANCCL2JlR0X/view?usp=share_link) (Term paper, 2019)
 
-Starting From the Title: Translating a Captured Ruler and His Captivating Ci ([UPenn DoubleSpeak](https://www.doublespeakmagazine.org/), 2018)
+Starting From the Title: Translating a Captured Ruler and His Captivating Ci ([UPenn DoubleSpeak](http://www.doublespeakmagazine.org/), 2018)

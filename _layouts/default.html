@@ -2,27 +2,11 @@
 <html lang="{{ site.lang | default: "en-US" }}">
   <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
 {% seo %}
     <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
-    <!--[if lt IE 9]>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
-    <![endif]-->
-  <style>
-  img.icon {
-    width:24px;
-    height:24px;
-    border:0;
-  }
-  img:hover {
-    box-shadow: 0 0 2px 1px rgba(33, 88, 199, 0.5);
-  }
-  img.noHover{
-    pointer-events: none;
-  }
-  </style>
+    <link rel="icon" href="{{ "/favicon.ico" | relative_url }}">
   </head>
   <body>
     <div class="wrapper">
@@ -33,31 +17,18 @@
           <img class="noHover" src="{{ site.logo | relative_url }}" alt="Profile picture" style="width:150px;height:150px;border:0;" />
         {% endif %}
 
-
-        <link rel="icon" href="/favicon.ico">
-
         <p>{{ site.description | default: site.github.project_tagline }}</p>
 
-        {% if site.github.is_user_page %}
         <p class="view">
-        <a href="https://scholar.google.com/citations?user=Ex1TH2UAAAAJ&hl=en" target="_blank"> <img class="icon" src="assets/img/gscholar.png" alt="GScholar link"/></a>
-        <a href="https://www.linkedin.com/in/itsyuchao" target="_blank"> <img class="icon" src="assets/img/linkedin.svg" alt="Linkedin link"/></a>
-        <a href="https://github.com/itsyuchao" target="_blank"> <img class="icon" src="assets/img/github.svg" alt="GitHub link"/></a>
-        <a href="mailto:wang.yuchao@duke.edu"> <img class="icon" src="assets/img/email.png" alt="Email"/></a></p>
+        <a href="https://scholar.google.com/citations?user=Ex1TH2UAAAAJ&hl=en" target="_blank"> <img class="icon" src="{{ "/assets/img/gscholar.png" | relative_url }}" alt="GScholar link"/></a>
+        <a href="https://www.linkedin.com/in/itsyuchao" target="_blank"> <img class="icon" src="{{ "/assets/img/linkedin.svg" | relative_url }}" alt="Linkedin link"/></a>
+        <a href="https://github.com/itsyuchao" target="_blank"> <img class="icon" src="{{ "/assets/img/github.svg" | relative_url }}" alt="GitHub link"/></a>
+        <a href="mailto:wang.yuchao@duke.edu"> <img class="icon" src="{{ "/assets/img/email.png" | relative_url }}" alt="Email"/></a></p>
         <p><big>
-        <a href="./research.html" >Research</a>.
-        <a href="./misc.html" >Misc</a>.
-        <a href="./assets/pdfs/cv_yuchao-wang.pdf" target="_blank">CV</a>.
-        <a href="./tools.html" >Tools</a>.</big></p>
-        {% endif %}
-
-        {% if site.show_downloads %}
-        <ul class="downloads">
-          <li><a href="{{ site.github.zip_url }}">Download <strong>ZIP File</strong></a></li>
-          <li><a href="{{ site.github.tar_url }}">Download <strong>TAR Ball</strong></a></li>
-          <li><a href="{{ site.github.repository_url }}">View On <strong>GitHub</strong></a></li>
-        </ul>
-        {% endif %}
+        <a href="{{ "/research.html" | relative_url }}">Research</a>.
+        <a href="{{ "/misc.html" | relative_url }}">Misc</a>.
+        <a href="{{ "/assets/pdfs/cv_yuchao-wang.pdf" | relative_url }}" target="_blank">CV</a>.
+        <a href="{{ "/tools.html" | relative_url }}">Tools</a>.</big></p>
       </header>
       <section>
 
@@ -68,7 +39,6 @@
         <p><small>Built with <a href="https://jekyllrb.com/">Jekyll</a> &mdash; <a href="https://github.com/pages-themes/minimal/">Minimal</a> Theme. <br>Yuchao Wang, 2026.</small></p>
       </footer>
     </div>
-    <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
     <script data-goatcounter="https://itsyuchao.goatcounter.com/count"
             async src="//gc.zgo.at/count.js"></script>
   </body>

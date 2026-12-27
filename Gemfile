@@ -1,7 +1,5 @@
-# frozen_string_literal: true
+# Local preview only: GitHub Pages builds the live site with its own versions.
+source "https://rubygems.org"
 
-source 'https://rubygems.org'
-
-gemspec
-
-    gem "github-pages", group: :jekyll_plugins
+gem "github-pages", group: :jekyll_plugins
+gem "webrick"

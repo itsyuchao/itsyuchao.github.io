@@ -15,6 +15,10 @@ a:hover, a:focus { color: #143A80; }
 	top: 5px;
 }
 
+img.icon { width: 24px; height: 24px; border: 0; }
+img:hover { box-shadow: 0 0 2px 1px rgba($blue, 0.5); }
+img.noHover { pointer-events: none; }
+
 /* All pages: ### topic = bold with a rule, paragraph = 15px text, list = 13px gray details */
 section {
 	h3 { margin: 32px 0 16px; padding-bottom: 8px; border-bottom: 1px solid #e5e5e5; font-size: 18px; }
@@ -36,7 +40,8 @@ section {
 	.figure, .enlarged { padding: 0; border: 0; background: #fff; cursor: zoom-in; }
 	.figure { flex: none; width: 240px; height: 160px; }  // 3:2 box
 	.figure img { display: block; width: 100%; height: 100%; object-fit: contain; }  // scale to fit, never stretch or crop
-	.enlarged { padding: 20px; cursor: zoom-out; }  // browser popover: click or Esc closes it
+	.enlarged { display: none; padding: 20px; cursor: zoom-out; }  // browser popover: click or Esc closes it
+	.enlarged:popover-open { display: block; }  // older browsers just keep the thumbnail
 	.enlarged img { display: block; max-width: calc(100vw - 80px); max-height: calc(100vh - 80px); }
 	.enlarged::backdrop { background: rgba(0, 0, 0, 0.6); }
 	.button {

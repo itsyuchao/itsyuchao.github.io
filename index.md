@@ -13,7 +13,7 @@ Before that, I graduated *summa cum laude* with a **B.A. in Cognitive Science** 
 
 - My undergraduate thesis explored the neural correlates of beauty in literary stories ([link](https://www.nature.com/articles/s42003-021-02926-0)). I was advised by Dr. Franziska Hartung and Dr. Anjan Chatterjee at [Penn Center for Neuroaesthetics](https://neuroaesthetics.med.upenn.edu/).
 
-- My summer research investigated how beauty in peacock feathers may be a form of camouflage ([link](https://journals.plos.org/plosone/article/authors?id=10.1371/journal.pone.0210924)). I was advised by Dr. Suzanne Amador Kane in [Haverford Biophysics Lab](https://www.haverford.edu/users- /samador).
+- My summer research investigated how beauty in peacock feathers may be a form of camouflage ([link](https://journals.plos.org/plosone/article/authors?id=10.1371/journal.pone.0210924)). I was advised by Dr. Suzanne Amador Kane in [Haverford Biophysics Lab](https://www.haverford.edu/users/samador).
 
 * * *
 
